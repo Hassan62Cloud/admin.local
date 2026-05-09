@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Saya</title>
+    <style>
+        /* CSS Sederhana untuk Tampilan */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #34495e;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+        nav a:hover {
+            background: #1abc9c;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+        }
+        .main-content {
+            text-align: center;
+            padding: 50px 0;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Selamat Datang di Website Saya</h1>
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Tentang</a>
+        <a href="#">Layanan</a>
+        <a href="#">Kontak</a>
+    </nav>
+
+    <div class="container">
+        <section class="main-content">
+            <h2>Halo, Dunia!</h2>
+            <p>Ini adalah website pertama saya yang dibuat menggunakan HTML dan CSS. Anda bisa mengubah teks ini sesuai dengan keinginan Anda.</p>
+            <button style="padding: 10px 20px; background: #1abc9c; color: white; border: none; cursor: pointer; border-radius: 5px;">
+                Pelajari Lebih Lanjut
+            </button>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Website Saya - Dibuat dengan Gemini</p>
+    </footer>
+
+</body>
+</html>
